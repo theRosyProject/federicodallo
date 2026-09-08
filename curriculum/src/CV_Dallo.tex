@@ -1,0 +1,357 @@
+%% Copyright 2006-2015 Xavier Danaux (xdanaux@gmail.com).
+%
+% This work may be distributed and/or modified under the
+% conditions of the LaTeX Project Public License version 1.3c,
+% available at http://www.latex-project.org/lppl/.
+
+
+\documentclass[11pt,a4paper,sans]{moderncv}        % possible options include font size ('10pt', '11pt' and '12pt'), paper size ('a4paper', 'letterpaper', 'a5paper', 'legalpaper', 'executivepaper' and 'landscape') and font family ('sans' and 'roman')
+
+% moderncv themes
+\moderncvstyle{casual}                             % style options are 'casual' (default), 'classic', 'banking', 'oldstyle' and 'fancy'
+\moderncvcolor{blue}                               % color options 'black', 'blue' (default), 'burgundy', 'green', 'grey', 'orange', 'purple' and 'red'
+%\renewcommand{\familydefault}{\sfdefault}         % to set the default font; use '\sfdefault' for the default sans serif font, '\rmdefault' for the default roman one, or any tex font name
+%\nopagenumbers{}                                  % uncomment to suppress automatic page numbering for CVs longer than one page
+
+% character encoding
+%\usepackage[utf8]{inputenc}                       % if you are not using xelatex ou lualatex, replace by the encoding you are using
+%\usepackage{CJKutf8}                              % if you need to use CJK to typeset your resume in Chinese, Japanese or Korean
+
+% adjust the page margins
+\usepackage[scale=0.75]{geometry}
+%\setlength{\hintscolumnwidth}{3cm}                % if you want to change the width of the column with the dates
+%\setlength{\makecvheadnamewidth}{10cm}            % for the 'classic' style, if you want to force the width allocated to your name and avoid line breaks. be careful though, the length is normally calculated to avoid any overlap with your personal info; use this at your own typographical risks...
+
+% personal data
+\name{Federico}{Dallo}
+\title{Staff Researcher}                               % optional, remove / comment the line if not wanted
+\address{Via Piero Gobetti, 101}{40129 Bologna}{Italy}% optional, remove / comment the line if not wanted; the "postcode city" and "country" arguments can be omitted or provided empty
+\phone[mobile]{+39~(348)~990~2360}                   % optional, remove / comment the line if not wanted; the optional "type" of the phone can be "mobile" (default), "fixed" or "fax"
+\phone[fixed]{+39~(051)~639~8453}
+%\phone[fax]{+3~(456)~789~012}
+\email{federico.dallo@cnr.it}                               % optional, remove / comment the line if not wanted
+\homepage{therosyproject.github.io/federicodallo/}                         % optional, remove / comment the line if not wanted
+\social[linkedin]{federico-dallo-b351a582}                        % optional, remove / comment the line if not wanted
+%\social[xing]{john\_doe}                           % optional, remove / comment the line if not wanted
+%\social[twitter]{jdoe}                             % optional, remove / comment the line if not wanted
+\social[github]{theRosyProject}                              % optional, remove / comment the line if not wanted
+%\social[gitlab]{jdoe}                              % optional, remove / comment the line if not wanted
+%\social[skype]{jdoe}                               % optional, remove / comment the line if not wanted
+%\extrainfo{additional information}                 % optional, remove / comment the line if not wanted
+%\photo[64pt][0.4pt]{picture}                       % optional, remove / comment the line if not wanted; '64pt' is the height the picture must be resized to, 0.4pt is the thickness of the frame around it (put it to 0pt for no frame) and 'picture' is the name of the picture file
+%\quote{I’m a highly motivated and independent scholar that is able to reach his objective. I’m a ductile person and I do not fear facing new challenges: I’m open to explore research fields that are distant from my background and I’m able to adapt my methodological approach when necessary. I never stop learning. This is how I obtained some significant professional and personal achievements: being able to start my independent research path attracting independent research funds and being considered a valuable resource in the research groups I’ve been collaborating. When working in team and when mentoring students I always do my best to help everyone expressing their potential: supporting diversity and inclusivity to create the best possible environment, necessary to achieve highest goals.}                                 % optional, remove / comment the line if not wanted
+
+
+% bibliography adjustements (only useful if you make citations in your resume, or print a list of publications using BibTeX)
+%   to show numerical labels in the bibliography (default is to show no labels)
+%\makeatletter\renewcommand*{\bibliographyitemlabel}{\@biblabel{\arabic{enumiv}}}\makeatother
+\renewcommand*{\bibliographyitemlabel}{[\arabic{enumiv}]}
+%   to redefine the bibliography heading string ("Publications")
+%\renewcommand{\refname}{Articles}
+
+% bibliography with mutiple entries
+%\usepackage{multibib}
+%\newcites{book,misc}{{Books},{Others}}
+%----------------------------------------------------------------------------------
+%            content
+%----------------------------------------------------------------------------------
+\begin{document}
+%\begin{CJK*}{UTF8}{gbsn}                          % to typeset your resume in Chinese using CJK
+%-----       resume       ---------------------------------------------------------
+\makecvtitle
+
+I’m a highly motivated and independent scholar that is able to reach his objective. I’m a ductile person and I do not fear facing new challenges: I’m open to explore research fields that are distant from my background and I’m able to adapt my methodological approach when necessary. I never stop learning. This is how I obtained some significant professional and personal achievements: being able to start my independent research path attracting independent research funds and being considered a valuable resource in the research groups I’ve been collaborating. When working in team and when mentoring students I always do my best to help everyone expressing their potential: supporting diversity and inclusivity to create the best possible environment, necessary to achieve highest goals.
+
+Currently, my research focuses on understanding the relationship between human behavior and environmental hazards to develop impactful interventions and policies that enhance societal resilience and public health.
+
+As evidence of these achievements, I have secured over EUR 750,000 in competitive research funding as principal investigator, including a Marie Skłodowska-Curie Individual Fellowship (PIONEER, EUR 250,000), two Horizon Europe projects as Partner Leader (MISO and HEALTHRISKADAPT, totaling EUR 450,000), and a CITRIS Seed Award at the University of California, Berkeley. I also co-authored a US provisional patent on systems to reduce indoor particulate exposure in residential buildings. I am the founder of \href{https://particularmatter.org/}{Particular Matter}, an open initiative dedicated to enhancing indoor environmental quality through sensor networks and artificial intelligence, with the foundational principle that everyone has the right to breathe clean air.
+
+\section{Education}
+%\cventry{year--year}{Degree}{Institution}{City}{\textit{Grade}}{Description}  % arguments 3 to 6 can be left empty
+\cventry{2023--current}{Researcher}{National Research Council of Italy}{Venice}{\textit{Liv. III}}{
+Developing wireless sensor networks technologies and IoT applications for Atmospheric, Climate and Public Health Sciences. Project Partner Leader of Horizon EU projects
+MISO (GA 101086541), and HealthRiskAdapt (101157458). Affiliated researcher at the \textit{University of California, Berkeley}’s Center for the Built Environment (CBE) and the Environmental Quality Laboratory at the \textit{University of Sydney}, collaborating on research projects aimed at improving indoor air quality.
+}
+\cventry{2021--2023}{Postdoctoral Researcher}{University of California}{Berkeley}{\textit{}}{
+Marie Skłodowska-Curie Fellow looking for the development of low-cost sensors technologies and applications for Atmospheric and Climate Sciences. Researcher at the Center for the Built Environment (CBE) collaborating on industry-funded research project looking at improving Indoor Air Quality. Supervisors: Prof. Schiavon Stefano, Prof. Barbante Carlo.
+}
+\cventry{2017--2021}{Postdoctora Researcher}{National Research Council of Italy}{Venice}{\textit{}}{
+Development of hardware and software technologies for the environmental monitoring of remote alpine and polar areas. Supervisor: Prof. Barbante Carlo.
+}
+\cventry{16-02-2017}{PhD - Cum Laude}{Ca' Foscari University}{Venice}{\textit{}}{
+Developing of a quantitative analytical method for the analysis of the diffusion of VOCs in the snowpack. Supervisor: Prof. Barbante Carlo.
+} 
+\cventry{2011--2013}{MSc - Chemistry}{University of Ferrara}{City}{\textit{110/110\&L}}{
+Study of the electronic properties of homologous series of linear polyenes.	Supervisor: Prof. Angeli Celestino.
+}
+\cventry{2008--2011}{BSc - Chemistry}{University of Ferrara}{City}{\textit{110/110\&L}}{
+Study of the electronic properties of homologous series of linear polyenes.	Supervisor: Prof. Angeli Celestino.
+}
+
+\section{Fundings}
+
+%\cventry{year--year}{Degree}{Institution}{City}{\textit{Grade}}{Description}
+\cventry{2024--2028}{HORIZON-MISS-2023-CLIMA-01-03}{Horizon Europe. Proposal nr. 101157458}{}{\textit{EUR 300,000.00}}{
+Acronym: HEALTHRISKADAPT, Total funding: EUR 5.9M, 48-month. Development of transformative adaptation strategies to tackle climate-related health risks across Europe.
+}
+\cventry{2022--2026}{HORIZON-CL6-2022-GOVERNANCE-01-07}{Horizon Europe. Proposal nr. 101086541}{}{\textit{EUR 150,000.00}}{
+Acronym: MISO, Funding amount: EUR 3.5M, 42-month. Development of new technology for acquiring in-situ observation datasets in remote polar areas to improve the assessment of $CO_2$ and $CH_4$ emissions sources.
+}
+\cventry{2021--2024}{Marie Skłodowska-Curie Actions}{Horizon Europe. Proposal nr. 844526}{}{\textit{EUR 250,000.00}}{
+Acronym: PIONEER, Total funding: EUR 350k, 36-month. Postdoctoral Fellowship: establish an LCS wireless sensor network to assess the effectiveness of low-cost technologies in the study of transboundary transport of tropospheric ozone.
+}
+\cventry{2021--2022}{CITRIS and the Banatao Institute Seed Awards}{University of California, Berkeley. Proposal nr. 2021-0000000055}{}{\textit{EUR 50,000.00}}{
+UC Berkeley Grand Challenge Theme: Digital Health Innovation, Project Title: Clearing the air, 12-month. Using smart thermostats to develop an automated solution that utilizes existing technologies to coordinate residential HVAC systems to minimize occupant exposure to PM2.5 during wildfires in California.
+}
+\cventry{2018--2019}{Arctic Field Grant}{The Research Council of Norway (RCN). Grant nr. 282613}{}{\textit{EUR 8,000.00}}{
+Acronym: O3NET, Total funding: EUR 8k, 12-month. Assess the reliability of low-cost sensors for the determination of near-surface ozone mixing ratio in remote areas.
+}
+
+\section{Patents}
+%\cventry{year--year}{Degree}{Institution}{City}{\textit{Grade}}{Description}
+\cventry{2022}{Provisional Patent}{University of California}{Berkeley}{\textit{}}{
+Schiavon S., Modera M., Parkinson T., Duarte C. Dallo F. \textit{System to Reduce Indoor Particulate Exposure in Residential Buildings}. Application B23-002-UCBK-002400.
+}
+
+\section{Teaching, Mentoring \& Professional}
+%\cventry{year--year}{Degree}{Institution}{City}{\textit{Grade}}{Description}
+\cventry{2024--current}{Project Leader}{National Research Council of Italy}{Venice}{\textit{}}{
+Responsible for leading research-industry collaboration with FIAMM Energy and Technology Spa.
+}
+\cventry{2023--2024}{Lab Manager}{National Research Council of Italy}{Venice}{\textit{}}{
+Responsible for Reactive Gases research at the Regional Station GAW-WMO 0-380-0-MRG. Col Margherita High Altitude Observatory.
+}
+\cventry{2022}{Lecturer}{University of California}{Berkeley}{\textit{}}{
+Teaching R and mentorship PhD and postgraduate students enrolled in Building Science programs at the Center of Environmental Design Research. ARCH 249 Module 3.
+}
+\cventry{2022}{Mentoring - Undergraduate Research Apprentice Program}{University of California}{Berkeley}{\textit{}}{
+Supervision of three undergraduate students: Angela Kou, Aayushi Jain and Anusha Kansal; in a research-education project, promoting diversity and inclusion of Women in Science. The project, in which we developed a low-cost sensing system for indoor monitoring of PM2.5, was financially supported by the CITRIS Clearing the air projcect. git/clearing-the-air.
+}
+\cventry{2021}{Mentoring - Undergraduate Research Apprentice Program}{University of California}{Berkeley}{\textit{}}{
+Supervision of six undergraduate students: Janek de Silva, Pranav Kalra, Divya Mallemadugala, Jerry Zhang and Naichen Zhao; in a research-education project. Goal of the project was design a low-cost Personal Comfort System with IoT features (e.g. wireless connectivity, bluetooth interface) to be installed as add-on in Staples Hyken Mesh Chair to increase user thermal comfort and safe building energy. git/pcs-chair.
+}
+\cventry{2021}{Mentoring - Research-training "Alternanza Scuola-Lavoro"}{ITIS Max Plank}{Treviso - IT}{\textit{}}{
+The project started in January 2020 and continued throughout the Covid-19 pandemic, thanks to the great motivation of the students and teachers, and was completed during spring 2021. Goal of the project was to develop a low-cost wireless PCB equipped with LoRa technology to be used for developing a wireless sensor networks. git/MRGLoRaNetwork.
+}
+\cventry{2017--2021}{Lab Manager}{National Research Council of Italy}{Venice}{\textit{}}{
+Responsible for IT and sensory systems management of the Regional Station GAW-WMO 0-380-0-MRG. Col Margherita High Altitude Observatory.
+}
+\cventry{2017--current}{Member of Scientific Board}{Officina Journal}{Venice}{\textit{}}{
+OFFICINA is a magazine of Architecture, Technology and Environment born in 2014 in digital format (ISSN 2384-9029) and registered at the court of Treviso under the number n. 245/2017 as a print publication in 2017 (ISSN 2532-1218). OFFICINA is a Scientific Journal included in the ANVUR lists for Area 08 starting from issue 16 of 2017.
+}
+\cventry{2021--current}{Founder}{Particular Matter}{}{\textit{}}{
+\href{https://particularmatter.org/}{particularmatter.org} — An open initiative dedicated to enhancing indoor environmental quality through sensor networks and artificial intelligence. The project grew out of the PIONEER Marie Skłodowska-Curie Fellowship (GA 844526) and currently participates in the Horizon Europe HealthRiskAdapt project (GA 101157458).
+}
+\cventry{2017}{Founder}{Venice Climate Lab}{}{\textit{}}{
+The Venice Climate Lab (VCL) is a group of experts in climate change who recognizes art and creativity as powerful connectors between people and science. We organize and promote events at the intersection of art and climate science to build opportunities to communicate the consequences of climate change on society, economy and the environment.
+}
+\cventry{2015--2016}{Member of the “Committee on self-managed activities by students”}{Ca' Foscari University}{Venice}{\textit{}}{
+The committee is formed by Professorss and students of Ca’ Foscari and has the role of promote and financing student’s projects and provides a total amount of about EUR 40,000.00 euros per year.
+}
+\cventry{2015--2016}{Academic Tutor in Statistics}{Ca' Foscari University}{Venice}{\textit{}}{
+At the Department of Environmental Science, Informatics and Statistics, class for solving exercises in descriptive statitics, probability, inference in support of the course in statistics of the bachelor degree in Environmental Sciences. The course includes programming with R. Supervisor: Prof. Gaetan Carlo.
+}
+\cventry{2014--2016}{Academic Tutor in Physics}{Ca' Foscari University}{Venice}{\textit{}}{Class for solving exercises in electromagnetism and waves in support of the course in physics of the bachelor degree in Chemistry. Supervisor: Prof. Battaglin Giancarlo.
+}
+\cventry{2015}{Academic Tutor in Earth’s Climate: Past, Present and Future}{Ca' Foscari University - Harvard, Summer School}{Venice}{\textit{}}{
+This course deals with past present and future climate changes as evinced from the most recent studies on palaeoclimate archives, such as marine sediments and ice cores. Supervisor: Barbante Carlo.
+}
+\cventry{2014}{National Habilitation in Chemistry}{}{Italy}{\textit{}}{
+Qualification for professional practice as a chemist.
+}
+
+\nocite{*}
+\bibliographystyle{unsrt}
+\bibliography{publications}
+
+
+\section{Scientific Expeditions}
+%\cventry{year--year}{Degree}{Institution}{City}{\textit{Grade}}{Description}
+\cventry{2020--Sept}{Survey at Mt. Grand Combin}{Institute of Polar Sciences}{Ollomont (IT)}{\textit{}}{
+Ice core drilling campaign as part of the Ice Memory Project.
+}
+\cventry{2019}{Survey at Ny-Alesund}{Institute of Polar Sciences}{Svalbard (NO)}{\textit{}}{
+Project O3NET for testing the adoption of low-cost sensor technology for the measurement of tropospheric ozone concentration in remote polar areas (1-month).
+}
+\cventry{2018}{Survey at Ny-Alesund}{Institute of Polar Sciences}{Svalbard (NO)}{\textit{}}{
+Project O3NET for testing the adoption of low-cost sensor technology for the measurement of tropospheric ozone concentration in remote polar areas (1-month).
+}
+\cventry{2017}{Survey at Ny-Alesund}{Institute of Polar Sciences}{Svalbard (NO)}{\textit{}}{
+Project ASIHAD for the study of post depositional processes on the surface of the winter snow in order to evaluate the accumulation and release to the atmosphere of pollutants in the absence of light conditions. For the monitoring of air/aerosol particulate in winter conditions of absence or minimum production of compounds derived from primary oceanic production. For the evaluation of the chemical composition of the winter snow cover at high altitude, at medium altitude and close to Ny-Alesund (1-month).
+}
+\cventry{2016}{Survey at Mont Blanc}{Institute of Polar Sciences}{Chamonix (CH)}{\textit{}}{
+We have extracted ice cores from the "Col du Dome" (4304 m) glacier as part of the "Ice Memory project" in Chamonix, near the Mont-Blanc peak in eastern France. The goal, born out of the threat of global warming, is to build the world’s first library of glacier ice that will be preserved in Antarctica. (https://www.theguardian.com/science/2016/sep/ 04/protecting-data-stored-in-ice-mont-blanc-terrawatch) (1-week).
+}
+
+
+\section{Event \& Conference (excerpta)}
+%\cventry{year--year}{Degree}{Institution}{City}{\textit{Grade}}{Description}
+\cventry{2026-06-18}{Oral Presenter}{Indoor Air 2026}{Singapore}{\textit{}}{
+\textit{Open-Tool Frameworks for Cross-Platform Indoor Monitoring and Optimized Air Cleaning Strategies}. Dallo F., Tenti L., Palo A., Parkinson T., and Duarte C. An open, production-ready framework integrating low-cost sensors, open-source IoT infrastructure, and building control devices into a unified IAQ management system with real-time visualization, historical analysis, and data-driven control strategies.
+}
+\cventry{2026-05-18}{Invited Speaker}{University of Michigan}{2026 Global Health Summer Institute}{\textit{}}{Global Health, Local Impact: Advancing Environmental Justice Worldwide. \href{https://www.linkedin.com/posts/office-of-global-affairs-michigan-nursing-64978833a_globalhealthsummerinstitute-library-wildfire-share-7454536442107719680-d4Bd/?utm_source=share\&utm_medium=member_desktop\&rcm=ACoAABF4PhkBexU2DmCzwyma8PBNVLmURQO2TEE}{2026 Global Health Summer Institute}. A virtual conference exploring the link between people's health and the planet's.}
+\cventry{2026-05-06}{Poster Presenter}{EGU General Assembly 2026}{Vienna}{\textit{}}{
+EGU26-14158 | VPS4. \textit{Open-Tool Frameworks for Cross-Platform Indoor Monitoring and Optimized Air Cleaning Strategies}. Dallo F., Tenti L., Palo A., Parkinson T., and Duarte C. vPoster spot 5.
+}
+\cventry{2026-05-06}{Poster Presenter}{EGU General Assembly 2026}{Vienna}{\textit{}}{
+EGU26-14753 | ECS | ITS4.16/ERE6.7. \textit{Integrating Technical, Nature-Based, and Social Solutions: A Stakeholder-driven Approach to Climate Adaptation-Mitigation Synergies}. Dookie D.S., Dallo F., Liu H.Y., Wezenberg S., Jacobs P., Khoury E., Marcheggiani S., Beaumet J., Leone M., and Cao T.V. Hall X4 | X4.94.
+}
+\cventry{2026-05-05}{PICO Presenter}{EGU General Assembly 2026}{Vienna}{\textit{}}{
+EGU26-17029 | BG2.10. \textit{Evaluation of low-cost sensors for measurement of $CO_2$ and $CH_4$ fluxes at a Finnish wetland}. Treat C.C., Gehlmann M., Dallo F., Wastine B., Gaynullin B., Duong Gia H., and Cao T.V. PICO spot 2 | PICO2.2.
+}
+\cventry{2026-05-05}{PICO Presenter}{EGU General Assembly 2026}{Vienna}{\textit{}}{
+EGU26-17636 | ECS | BG2.10. \textit{Low-cost, high-frequency greenhouse-gas flux observations in wetlands using automated and portable chamber systems}. Duong Gia H., Dallo F., Heltne T., Gehlmann M., Wastine B., Gaynullin B., Treat C., Platt S.M., and Cao T.V. PICO spot 2 | PICO2.4.
+}
+\cventry{2026-05-05}{PICO Presenter}{EGU General Assembly 2026}{Vienna}{\textit{}}{
+EGU26-18348 | ECS | AS1.25. \textit{The observational effort for characterising turbulence and transport processes on the pre-Alpine range of Monte Baldo during the TEAMx Observational Campaign}. Doglioni G., Carpentari S., Giovannini L., Zardi D., and the Monte Baldo partners. PICO spot 5 | PICO5.5.
+}
+\cventry{2025-04-30}{Poster Presenter}{EGU General Assembly 2025}{Vienna}{\textit{}}{
+EGU25-20226 | ITS4.19/ERE6.9. \textit{Health Benefits of Optimized Control of Air Conditioning Systems and Portable Air Cleaners During Wildfire Events}. Dallo F. Hall X4 | X4.70.
+}
+\cventry{2024-07-11}{Oral Presenter}{Indoor Air 2024}{Honolulu, Hawai\textquoteleft{}i}{\textit{}}{
+\textit{Improving Air Quality using Smart Thermostats: Minimizing Indoor Exposure to Wildfire-Generated Fine Particulate Matter ($PM_{2.5}$)}. Dallo F., Parkinson T., Duarte C., Schiavon S., Um C.Y., Modera M., Raftery P., Barbante C., and Singer B.C.
+}
+\cventry{2023--June}{Podium Presenter}{Fondazione Bruno Kessler}{Trento}{\textit{}}{
+Invited speaker at the Fondazione Bruno Kessler summer school for dissemination of interdisciplinary research.
+}
+\cventry{20-10-2022}{Podium Presenter}{University of California}{Berkeley}{\textit{}}{
+Presenting the results of the Clearing the air project at the annual meeting of the industrial research partners.
+}
+\cventry{2022--June}{Podium Presenter}{Fondazione Bruno Kessler}{Trento}{\textit{}}{
+Invited speaker at the Fondazione Bruno Kessler summer school for dissemination of interdisciplinary research.
+}
+\cventry{2021--Dec}{Poster and Virtual Podium Presenter}{American Geoscience Union}{New Orleans}{\textit{}}{
+Presentation of the analytical performances of the original open-source low-cost sensor
+(LCS) system developed to measure tropospheric O3 in remote alpine environment.
+}
+\cventry{09-04-2021}{Streaming - Terre Altre}{Venice Climate Lab}{}{\textit{}}{
+Final event of the school-work alternation project for the dissemination of technical skills for monitoring the territory, to increase technological interest in the service of the environment. During the event some of the students involved in the project were presenting their experiences.
+}
+\cventry{21-10-2017}{Organizing Committee - Italian TEX User Group}{Ca' Foscari University}{Venice}{\textit{}}{
+Annual GUIT meeting 2017 hosted at Ca' Foscari University.
+}
+\cventry{11-09-2017}{Organizing Committee - Antarctic Research (PAIS)}{}{Trieste}{\textit{}}{
+APECS-Italy Space Annual meeting.
+}
+\cventry{14-06-2017}{Podium Speaker}{Ca' Foscari University}{Venice}{\textit{}}{
+Invited speaker at the PhD Graduation Ceremony at Teatro Goldoni, Venezia.
+}
+\cventry{09-09-2017}{Interview}{WIRED}{}{\textit{}}{
+It’s too late to save the glaciers, but scientist are saving some pieces in an Antarctic vault.
+}
+
+
+\section{Computer Skills */***}
+\cvitem{Operating Systems}{GNU-Linux***, OSX***, Win**}
+\cvitem{Program Languages}{R***, Python***, Bash***, Labview***, yaml**, C++**, Java**, Fortran**}
+\cvitem{GIS}{R***, QGis**}
+\cvitem{Graphical}{Gimp***, PremierePro***, FinalCut**, Blender*}
+\cvitem{CAD}{KiCad**}
+\cvitem{Other}{LaTeX***, Vim**}
+
+
+\section{Languages}
+\cvitemwithcomment{Italian}{Mother tongue}{}
+\cvitemwithcomment{English}{C1}{Reading, Writing, Speaking}
+\cvitemwithcomment{Spanish}{B2}{Reading, Listening, Speaking}
+\cvitemwithcomment{French}{A2}{Reading, Listening, Speaking}
+\cvitemwithcomment{Arabic}{A1}{Reading}
+
+% \section{Master thesis}
+% \cvitem{title}{\emph{Title}}
+% \cvitem{supervisors}{Supervisors}
+% \cvitem{description}{Short thesis abstract}
+% 
+% \section{Experience}
+% \subsection{Vocational}
+% \cventry{year--year}{Job title}{Employer}{City}{}{General description no longer than 1--2 lines.\newline{}%
+% Detailed achievements:%
+% \begin{itemize}%
+% \item Achievement 1;
+% \item Achievement 2, with sub-achievements:
+%   \begin{itemize}%
+%   \item Sub-achievement (a);
+%   \item Sub-achievement (b), with sub-sub-achievements (don't do this!);
+%     \begin{itemize}
+%     \item Sub-sub-achievement i;
+%     \item Sub-sub-achievement ii;
+%     \item Sub-sub-achievement iii;
+%     \end{itemize}
+%   \item Sub-achievement (c);
+%   \end{itemize}
+% \item Achievement 3.
+% \end{itemize}}
+% \cventry{year--year}{Job title}{Employer}{City}{}{Description line 1\newline{}Description line 2}
+% \subsection{Miscellaneous}
+% \cventry{year--year}{Job title}{Employer}{City}{}{Description}
+
+% \section{Computer skills}
+% \cvdoubleitem{category 1}{XXX, YYY, ZZZ}{category 4}{XXX, YYY, ZZZ}
+% \cvdoubleitem{category 2}{XXX, YYY, ZZZ}{category 5}{XXX, YYY, ZZZ}
+% \cvdoubleitem{category 3}{XXX, YYY, ZZZ}{category 6}{XXX, YYY, ZZZ}
+% 
+% \section{Interests}
+% \cvitem{hobby 1}{Description}
+% \cvitem{hobby 2}{Description}
+% \cvitem{hobby 3}{Description}
+% 
+% \section{Extra 1}
+% \cvlistitem{Item 1}
+% \cvlistitem{Item 2}
+% \cvlistitem{Item 3. This item is particularly long and therefore normally spans over several lines. Did you notice the indentation when the line wraps?}
+% 
+% \section{Extra 2}
+% \cvlistdoubleitem{Item 1}{Item 4}
+% \cvlistdoubleitem{Item 2}{Item 5\cite{book1}}
+% \cvlistdoubleitem{Item 3}{Item 6. Like item 3 in the single column list before, this item is particularly long to wrap over several lines.}
+% 
+% \section{References}
+% \begin{cvcolumns}
+%   \cvcolumn{Category 1}{\begin{itemize}\item Person 1\item Person 2\item Person 3\end{itemize}}
+%   \cvcolumn{Category 2}{Amongst others:\begin{itemize}\item Person 1, and\item Person 2\end{itemize}(more upon request)}
+%   \cvcolumn[0.5]{All the rest \& some more}{\textit{That} person, and \textbf{those} also (all available upon request).}
+% \end{cvcolumns}
+
+% Publications from a BibTeX file without multibib
+%  for numerical labels: \renewcommand{\bibliographyitemlabel}{\@biblabel{\arabic{enumiv}}}% CONSIDER MERGING WITH PREAMBLE PART
+%  to redefine the heading string ("Publications"): \renewcommand{\refname}{Articles}
+%\nocite{*}
+%\bibliographystyle{plain}
+%\bibliography{publications}                        % 'publications' is the name of a BibTeX file
+
+% Publications from a BibTeX file using the multibib package
+%\section{Publications}
+%\nocitebook{book1,book2}
+%\bibliographystylebook{plain}
+%\bibliographybook{publications}                   % 'publications' is the name of a BibTeX file
+%\nocitemisc{misc1,misc2,misc3}
+%\bibliographystylemisc{plain}
+%\bibliographymisc{publications}                   % 'publications' is the name of a BibTeX file
+
+% \clearpage
+% %-----       letter       ---------------------------------------------------------
+% % recipient data
+% \recipient{Company Recruitment team}{Company, Inc.\\123 somestreet\\some city}
+% \date{January 01, 1984}
+% \opening{Dear Sir or Madam,}
+% \closing{Yours faithfully,}
+% \enclosure[Attached]{curriculum vit\ae{}}          % use an optional argument to use a string other than "Enclosure", or redefine \enclname
+% \makelettertitle
+% 
+% Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis ullamcorper neque sit amet lectus facilisis sed luctus nisl iaculis. Vivamus at neque arcu, sed tempor quam. Curabitur pharetra tincidunt tincidunt. Morbi volutpat feugiat mauris, quis tempor neque vehicula volutpat. Duis tristique justo vel massa fermentum accumsan. Mauris ante elit, feugiat vestibulum tempor eget, eleifend ac ipsum. Donec scelerisque lobortis ipsum eu vestibulum. Pellentesque vel massa at felis accumsan rhoncus.
+% 
+% Suspendisse commodo, massa eu congue tincidunt, elit mauris pellentesque orci, cursus tempor odio nisl euismod augue. Aliquam adipiscing nibh ut odio sodales et pulvinar tortor laoreet. Mauris a accumsan ligula. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse vulputate sem vehicula ipsum varius nec tempus dui dapibus. Phasellus et est urna, ut auctor erat. Sed tincidunt odio id odio aliquam mattis. Donec sapien nulla, feugiat eget adipiscing sit amet, lacinia ut dolor. Phasellus tincidunt, leo a fringilla consectetur, felis diam aliquam urna, vitae aliquet lectus orci nec velit. Vivamus dapibus varius blandit.
+% 
+% Duis sit amet magna ante, at sodales diam. Aenean consectetur porta risus et sagittis. Ut interdum, enim varius pellentesque tincidunt, magna libero sodales tortor, ut fermentum nunc metus a ante. Vivamus odio leo, tincidunt eu luctus ut, sollicitudin sit amet metus. Nunc sed orci lectus. Ut sodales magna sed velit volutpat sit amet pulvinar diam venenatis.
+% 
+% Albert Einstein discovered that $e=mc^2$ in 1905.
+% 
+% \[ e=\lim_{n \to \infty} \left(1+\frac{1}{n}\right)^n \]
+% 
+% \makeletterclosing
+
+%\clearpage\end{CJK*}                              % if you are typesetting your resume in Chinese using CJK; the \clearpage is required for fancyhdr to work correctly with CJK, though it kills the page numbering by making \lastpage undefined
+\end{document}
+
+
+%% end of file `template.tex'.
