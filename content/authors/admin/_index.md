@@ -45,9 +45,15 @@ bio: My research interests include air quality, sensors network and statistical 
   analysis.
 ---
 
-Federico Dallo, PhD. I am a Staff Researcher at the **National Research Council of Italy**. Previously, I worked as a Marie Curie Postdoctoral Researcher at the Center for the Built Environment (CBE) at the University of California, Berkeley. My expertise lies in air quality monitoring for both indoor and outdoor environments.
+Federico Dallo, PhD. I am a Staff Researcher at the **National Research Council of Italy**. Previously, I worked as a Marie Curie Postdoctoral Researcher at the Center for the Built Environment (CBE) at the **University of California, Berkeley**. My expertise lies in air quality monitoring for both indoor and outdoor environments.
 
 I am also the founder of [**Particular Matter**](https://particularmatter.org/) — an open initiative dedicated to enhancing indoor environmental quality through sensor networks and artificial intelligence, with the foundational principle that everyone has *the right to breathe clean air*.
+
+I have contributed to several EU-funded research projects on air quality and environmental health:
+
+- [**PIONEER**](https://cordis.europa.eu/project/id/844526) (2021–2023)
+- [**MISO**](https://cordis.europa.eu/project/id/101086541) (2023–2026)
+- [**healthRiskADAPT**](https://cordis.europa.eu/project/id/101157458) (2024–2028)
 
 
 {{< icon name="download" pack="fas" >}} Download my {{< staticref "uploads/resume.pdf" "newtab" >}}resumé{{< /staticref >}}.

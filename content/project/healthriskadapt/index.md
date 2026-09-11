@@ -19,10 +19,10 @@ url_slides: ""
 url_video: ""
 ---
 
-**Horizon Europe** | GA 101157458 | Nov 2024 – Oct 2028 | €5.6M
+**Horizon Europe** | GA 101157458 | Nov 2024 – Oct 2028 | €5,881,451.25
 
 healthRiskADAPT develops health risk assessment services and innovative adaptation options against climate-related threats — heatwaves, air pollution, wildfire emissions, and pollen — in Mediterranean, Alpine, and Continental regions. The project co-creates integrated adaptation solutions (technical, nature-based, and social) and builds interactive toolkits for local and regional authorities.
 
 Federico Dallo is Project Partner Leader, contributing to sensor-based environmental monitoring and data analysis for health risk quantification.
 
-**Coordinator:** NILU (Norway) | **Partners:** organisations across Europe
+**Coordinator:** NILU (Norway) | **Partners:** 20 international organisations | **Total funding:** €5,881,451.25, of which €301,250.00 is allocated to CNR (Federico Dallo)
